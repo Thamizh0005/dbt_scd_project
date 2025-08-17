@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: exercise_source
+    database: EXERCISE_DB
+    schema: PUBLIC
+    tables:
+      - name: CUSTOMER_SOURCE
